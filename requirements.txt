@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+sentence-transformers==2.2.2
+transformers==4.30.2
+pytubefix
+google-api-python-client
+numpy
+tqdm
